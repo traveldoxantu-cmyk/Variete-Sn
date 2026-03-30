@@ -1,0 +1,58 @@
+import { Product } from '../contexts/CartContext';
+
+export const products: Product[] = [
+  {
+    id: '1',
+    name: 'Œufs Frais Bio',
+    price: 2500,
+    image: 'https://images.unsplash.com/photo-1664339307400-9c22e5f44496?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmcmVzaCUyMGVnZ3MlMjBiYXNrZXQlMjBmYXJtfGVufDF8fHx8MTc3NDgyNjUxMXww&ixlib=rb-4.1.0&q=80&w=1080',
+    category: 'Œufs',
+    description: 'Œufs frais de nos poules élevées en plein air. Qualité premium.',
+    unit: 'Plateau de 30',
+  },
+  {
+    id: '2',
+    name: 'Poulet Entier',
+    price: 4500,
+    image: 'https://images.unsplash.com/photo-1715034076526-79a3241d046d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmcmVlJTIwcmFuZ2UlMjBjaGlja2VucyUyMHBvdWx0cnl8ZW58MXx8fHwxNzc0ODI2NTEyfDA&ixlib=rb-4.1.0&q=80&w=1080',
+    category: 'Poulets',
+    description: 'Poulet fermier de qualité supérieure, élevé au grain.',
+    unit: 'Pièce (1.5-2 kg)',
+  },
+  {
+    id: '3',
+    name: 'Œufs Extra Frais',
+    price: 2000,
+    image: 'https://images.unsplash.com/photo-1664339307400-9c22e5f44496?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmcmVzaCUyMGVnZ3MlMjBiYXNrZXQlMjBmYXJtfGVufDF8fHx8MTc3NDgyNjUxMXww&ixlib=rb-4.1.0&q=80&w=1080',
+    category: 'Œufs',
+    description: 'Œufs extra frais pondus du jour. Idéal pour toutes préparations.',
+    unit: 'Plateau de 30',
+  },
+  {
+    id: '4',
+    name: 'Poulet Découpé',
+    price: 4800,
+    image: 'https://images.unsplash.com/photo-1715034076526-79a3241d046d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmcmVlJTIwcmFuZ2UlMjBjaGlja2VucyUyMHBvdWx0cnl8ZW58MXx8fHwxNzc0ODI2NTEyfDA&ixlib=rb-4.1.0&q=80&w=1080',
+    category: 'Poulets',
+    description: 'Poulet découpé prêt à cuisiner. Fraîcheur garantie.',
+    unit: 'Pièce (1.5-2 kg)',
+  },
+  {
+    id: '5',
+    name: 'Œufs Dorés',
+    price: 2800,
+    image: 'https://images.unsplash.com/photo-1664339307400-9c22e5f44496?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmcmVzaCUyMGVnZ3MlMjBiYXNrZXQlMjBmYXJtfGVufDF8fHx8MTc3NDgyNjUxMXww&ixlib=rb-4.1.0&q=80&w=1080',
+    category: 'Œufs',
+    description: 'Œufs premium avec jaunes orangés riches en nutriments.',
+    unit: 'Plateau de 30',
+  },
+  {
+    id: '6',
+    name: 'Poulet Fermier XL',
+    price: 5500,
+    image: 'https://images.unsplash.com/photo-1715034076526-79a3241d046d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmcmVlJTIwcmFuZ2UlMjBjaGlja2VucyUyMHBvdWx0cnl8ZW58MXx8fHwxNzc0ODI2NTEyfDA&ixlib=rb-4.1.0&q=80&w=1080',
+    category: 'Poulets',
+    description: 'Grand poulet fermier de 2.5 à 3 kg. Parfait pour les grandes familles.',
+    unit: 'Pièce (2.5-3 kg)',
+  },
+];
